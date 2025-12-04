@@ -1,0 +1,5 @@
+provider:
+  name: aws
+  environment:
+    AWS_ACCESS_KEY_ID: AKIAT6Y7MQTFY626PYWX
+    AWS_SECRET_ACCESS_KEY: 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
