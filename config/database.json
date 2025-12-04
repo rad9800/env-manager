@@ -1,0 +1,5 @@
+{
+  "aws_key": "AKIATQROIF27XVSFRIME",
+  "aws_secret": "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",
+  "db": "postgres://localhost/app"
+}
